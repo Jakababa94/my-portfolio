@@ -1,73 +1,77 @@
-# React + TypeScript + Vite
+# Job Onyango - MERN Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, high-performance portfolio website built for MERN stack developers. This project features a sleek dark mode design, responsive layout, and interactive components to showcase your skills and projects effectively.
 
-Currently, two official plugins are available:
+![Portfolio Preview](https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&q=80)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+-   **Modern Tech Stack**: Built with React 19, TypeScript, and Vite for blazing fast performance.
+-   **Responsive Design**: Fully responsive layout that looks great on mobile, tablet, and desktop.
+-   **Dark Mode Aesthetic**: Premium dark theme designed for developer portfolios.
+-   **Interactive UI**: Smooth animations using Framer Motion.
+-   **Easy Customization**: Centralized data file (`src/data/portfolio.ts`) for easy content updates.
+-   **SEO Friendly**: Semantic HTML structure.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+-   **Frontend Framework**: [React](https://react.dev/)
+-   **Build Tool**: [Vite](https://vitejs.dev/)
+-   **Language**: [TypeScript](https://www.typescriptlang.org/)
+-   **Styling**: [Tailwind CSS](https://tailwindcss.com/) (v3)
+-   **Icons**: [Lucide React](https://lucide.dev/)
+-   **Animations**: [Framer Motion](https://www.framer.com/motion/)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 📦 Installation
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+1.  **Clone the repository**
+    ```bash
+    git clone https://github.com/yourusername/my-portfolio.git
+    cd my-portfolio
+    ```
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+2.  **Install dependencies**
+    ```bash
+    npm install
+    ```
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+3.  **Start the development server**
+    ```bash
+    npm run dev
+    ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+4.  **Build for production**
+    ```bash
+    npm run build
+    ```
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 📝 Customization
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+All content is managed in a single file for convenience. To update the portfolio with your own information:
+
+1.  Open `src/data/portfolio.ts`.
+2.  Update the `personal` object with your name, title, bio, and social links.
+3.  Modify the `skills` array to reflect your technical expertise.
+4.  Update the `projects` array with your own work.
+
+### Changing Images
+-   **Profile Image**: Update the placeholder in `src/components/About.tsx`.
+-   **Project Images**: Update the `image` URL in the `projects` array in `src/data/portfolio.ts`.
+
+## 🚀 Deployment
+
+This project is optimized for deployment on platforms like Vercel, Netlify, or GitHub Pages.
+
+### Vercel (Recommended)
+1.  Push your code to a GitHub repository.
+2.  Import the project into Vercel.
+3.  Vercel will automatically detect Vite and configure the build settings.
+4.  Click **Deploy**.
+
+## 🤝 Contributing
+
+Contributions are welcome! If you find a bug or want to add a feature, please open an issue or submit a pull request.
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
