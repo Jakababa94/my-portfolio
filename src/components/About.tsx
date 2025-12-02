@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import passportImg from '../images/passport.jpg';
 
 const About: React.FC = () => {
     return (
@@ -51,10 +52,7 @@ const About: React.FC = () => {
                     <div className="relative group">
                         <div className="relative z-10 w-full max-w-sm mx-auto">
                             <div className="aspect-square rounded-lg bg-slate-700/50 overflow-hidden">
-                                {/* Placeholder for profile image */}
-                                <div className="w-full h-full bg-gradient-to-br from-slate-700 to-slate-800 flex items-center justify-center text-slate-500">
-                                    Profile Image
-                                </div>
+                                <img src={passportImg} alt="Profile Image" className="w-full h-full object-cover" />
                             </div>
                         </div>
                         <div className="absolute top-4 left-4 w-full h-full max-w-sm border-2 border-primary rounded-lg -z-0 translate-x-4 translate-y-4 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform"></div>
